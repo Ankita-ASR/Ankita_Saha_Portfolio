@@ -1,0 +1,20 @@
+PROJECT IMAGE CREDITS
+The following Pexels photographs are thematic stock images, not screenshots of the software.
+Pexels license: https://www.pexels.com/license/
+
+Women Safety Surveillance System — https://www.pexels.com/photo/surveillance-camera-mounted-on-the-wall-10902545/
+Library Management System — https://www.pexels.com/photo/books-in-the-library-13278839/
+Smart Parcel Delivery Optimizer — https://www.pexels.com/photo/parcels-inside-a-delivery-van-6170458/
+NeatPlanner — https://www.pexels.com/photo/planner-and-calendar-on-pick-background-5417666/
+FindIt — Lost & Found — https://www.pexels.com/photo/keys-5930/
+ToDo List Application — https://www.pexels.com/photo/close-up-of-an-empty-to-do-list-in-a-notebook-5861190/
+
+Smart parking: original prototype photo supplied by portfolio owner.
+Personal portfolio: original screenshot from an earlier version.
+Online image endpoints could not be tested or downloaded in the preparation environment; internet access is needed for the six stock photographs.
+To keep the images locally, download each source photograph to assets/project-thumbnails/ and replace its image URL in data.js with the matching local filename.
+
+
+Local project screenshots supplied by the portfolio owner:
+- assets/project-thumbnails/findit-screenshot.webp (FindIt project)
+- assets/project-thumbnails/todo-screenshot.webp (Focus Task / ToDo project)
